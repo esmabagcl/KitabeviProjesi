@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitabevi - Kayıt Ol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .auth-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .auth-card {
+            width: 400px;
+            max-width: 100%;
+            padding: 40px;
+            text-align: center;
+        }
+        .auth-card h2 {
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+        .auth-card .form-group {
+            text-align: left;
+            margin-bottom: 16px;
+        }
+        .auth-card label {
+            margin-bottom: 8px;
+        }
+        .auth-card select.form-input {
+            cursor: pointer;
+        }
+        .auth-card select.form-input option {
+            background: #0f172a;
+            color: #f8fafc;
+        }
+        .auth-card .btn-primary {
+            width: 100%;
+            margin-top: 10px;
+        }
+        .error-msg { color: #fca5a5; font-size: 0.85rem; margin-top: 12px; display: none; }
+        .success-msg { color: #34d399; font-size: 0.85rem; margin-top: 12px; display: none; }
+        .auth-links { margin-top: 20px; font-size: 0.9rem; color: #94a3b8; }
+        .auth-links a { color: #8b5cf6; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+        .auth-links a:hover { color: #a78bfa; }
+        .logo-icon-auth { margin-bottom: 20px; display: inline-block; filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.4)); }
+    </style>
+</head>
+<body class="dark-theme">
+    <div class="auth-container">
+        <div class="auth-card glass-panel">
+            <div class="logo-icon-auth">
+                <svg viewBox="0 0 24 24" width="56" height="56" stroke="#a78bfa" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </div>
+            <h2>Hesap Oluştur</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="username">Kullanıcı Adı</label>
+                    <input type="text" id="username" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">Rol</label>
+                    <select id="role" class="form-input">
+                        <option value="user">Kullanıcı (Sadece Okuma)</option>
+                        <option value="admin">Admin (Tam Yetki)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Kayıt Ol</button>
+                <div id="errorMsg" class="error-msg"></div>
+                <div id="successMsg" class="success-msg">Kayıt başarılı! Giriş sayfasına yönlendiriliyorsunuz...</div>
+            </form>
+            
+            <div class="auth-links">
+                Zaten hesabınız var mı? <a href="login.html">Giriş Yapın</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/apiClient.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

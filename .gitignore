@@ -1,0 +1,9 @@
+node_modules/
+*.db
+*.db-journal
+uploads/*
+!uploads/.gitkeep
+!uploads/saatleri_ayarlama.jpg
+!uploads/benim_adim_kirmizi.jpg
+!uploads/tutunamayanlar.jpg
+.env
